@@ -49,22 +49,19 @@
 	},
 	"ResourceModules": {
 		"ext.collection": {
-			"scripts": "ext.collection/collection.js",
+			"scripts": [
+				"ext.collection/collection.js",
+				"ext.collection/bookcreator.js"
+			],
 			"dependencies": [
-				"ext.collection.bookcreator",
-				"mediawiki.language"
+				"ext.collection.bookcreator.styles",
+				"mediawiki.language",
+				"mediawiki.storage",
+				"mediawiki.util"
 			]
 		},
 		"ext.collection.bookcreator.styles": {
 			"styles": "ext.collection.bookcreator.styles/bookcreator.less"
-		},
-		"ext.collection.bookcreator": {
-			"scripts": "ext.collection.bookcreator/bookcreator.js",
-			"dependencies": [
-				"mediawiki.storage",
-				"mediawiki.util",
-				"ext.collection.bookcreator.styles"
-			]
 		},
 		"ext.collection.checkLoadFromLocalStorage": {
 			"scripts": "ext.collection.checkLoadFromLocalStorage/check_load_from_localstorage.js",
@@ -79,7 +76,7 @@
 		},
 		"ext.collection.suggest": {
 			"scripts": "ext.collection.suggest/suggest.js",
-			"dependencies": "ext.collection.bookcreator"
+			"dependencies": "ext.collection"
 		},
 		"ext.collection.offline": {
 			"styles": "ext.collection.offline/offline.less"

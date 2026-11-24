@@ -216,7 +216,7 @@ class Hooks implements
 		}
 
 		$out = $context->getOutput();
-		$out->addModules( 'ext.collection.bookcreator' );
+		$out->addModules( 'ext.collection' );
 		$out->addModuleStyles( 'ext.collection.bookcreator.styles' );
 
 		$addRemoveState = $mode;
