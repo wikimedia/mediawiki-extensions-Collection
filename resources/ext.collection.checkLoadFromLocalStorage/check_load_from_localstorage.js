@@ -1,8 +1,12 @@
+/*!
+ * JavaScript for Special:Book?bookcmd=book_creator
+ * as linked from the sidebar on pages
+ */
 ( function ( mw, $ ) {
 
 	var script_url = mw.util.wikiScript( 'api' );
 	$( () => {
-		var c = mw.storage.get( 'collection' ),
+		var c = mw.storage.getObject( 'collection' ),
 			num_pages = 0,
 			shownTitle = '',
 			message,
@@ -22,11 +26,12 @@
 					params = {
 						action: 'collection',
 						submodule: 'postcollection',
-						collection: [ JSON.stringify( c ) ],
+						collection: JSON.stringify( c ),
 						format: 'json'
 					};
 					$.post( script_url, params, ( result ) => {
-						location.href = result.postcollection.redirect_url;
+						const data = JSON.parse( result[ 'response message' ] );
+						location.href = data.redirect_url;
 					}, 'json' );
 
 				}

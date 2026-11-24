@@ -31,7 +31,7 @@
 		 * @param {Object} collection
 		 */
 		function save_collection( collection ) {
-			mw.storage.set( 'collection', collection );
+			mw.storage.setObject( 'collection', collection );
 		}
 
 		window.wfCollectionSave = save_collection;
