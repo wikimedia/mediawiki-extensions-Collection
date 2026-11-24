@@ -78,9 +78,6 @@
 			"scripts": "ext.collection.suggest/suggest.js",
 			"dependencies": "ext.collection"
 		},
-		"ext.collection.offline": {
-			"styles": "ext.collection.offline/offline.less"
-		},
 		"ext.collection.bookcreator.messageBox": {
 			"dependencies": [
 				"mediawiki.hlist",
