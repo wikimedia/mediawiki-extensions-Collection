@@ -4,6 +4,7 @@
 			"Nayvik",
 			"Omshivaprakash",
 			"Shushruth",
+			"Srf123",
 			"VASANTH S.N.",
 			"రహ్మానుద్దీన్",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
@@ -35,6 +36,7 @@
 	"coll-no": "ಇಲ್ಲ",
 	"coll-cancel": "ರದ್ದು ಮಾಡು",
 	"coll-rendering_status": "<strong>ಸ್ಥಾನಮಾನ:</strong> $1",
+	"coll-rendering_page": "(ಪುಟ: $1)",
 	"coll-suggest_show": "ತೋರಿಸು",
 	"coll-print_export": "ಮುದ್ರಿಸು/ರಫ್ತು ಮಾಡು",
 	"coll-create_a_book": "ಪುಸ್ತಕವನ್ನು ಸೃಷ್ಟಿಸಿ",
