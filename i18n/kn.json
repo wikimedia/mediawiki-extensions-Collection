@@ -59,5 +59,7 @@
 	"coll-show_collection": "ಪುಸ್ತಕ ತೋರಿಸು",
 	"coll-show_collection_tooltip": "ನಿಮ್ಮ ಪುಸ್ತಕವನ್ನು ಸಂಪಾದಿಸಲು/ಡೌನ್ ಲೋಡ್ ಮಾಡಲು/ಕೊಳ್ಳಲು ಕ್ಲಿಕ್ಕಿಸಿ",
 	"coll-make_suggestions": "ಪುಟಗಳನ್ನು ಸೂಚಿಸು",
-	"coll-make_suggestions_tooltip": "ನಿಮ್ಮ ಪುಸ್ತಕದಲ್ಲಿನ ಪುಟಗಳ ಮೇಲೆ ಆಧಾರಿತ ಸೂಚನೆಗಳನ್ನು ತೋರಿಸು"
+	"coll-make_suggestions_tooltip": "ನಿಮ್ಮ ಪುಸ್ತಕದಲ್ಲಿನ ಪುಟಗಳ ಮೇಲೆ ಆಧಾರಿತ ಸೂಚನೆಗಳನ್ನು ತೋರಿಸು",
+	"coll-setting-toc-yes": "ಹೌದು",
+	"coll-setting-toc-no": "ಇಲ್ಲ"
 }
