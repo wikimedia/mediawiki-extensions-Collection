@@ -60,7 +60,7 @@ class Suggest {
 		$template = self::getCollectionSuggestTemplate( $mode, $param, $context->getSkin() );
 		$out = $context->getOutput();
 		$out->setPageTitleMsg( $context->msg( 'coll-suggest_title' ) );
-		$out->addModules( 'ext.collection.suggest' );
+		$out->addModules( 'ext.collection' );
 		$out->addTemplate( $template );
 	}
 

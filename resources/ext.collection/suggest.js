@@ -1,5 +1,15 @@
+/*!
+ * JavaScript for Special:Book?bookcmd=suggest
+ * This is linked as "Suggest pages" in the collection-creatorbox atop any page
+ * after enabling "Create a book" from the sidebar.
+ */
+
 /* global wfCollectionSave */
 ( function ( mw, $ ) {
+
+	if ( mw.util.getParamValue( 'bookcmd' ) !== 'suggest' ) {
+		return;
+	}
 
 	var script_url = mw.util.wikiScript( 'api' );
 

@@ -52,7 +52,8 @@
 			"scripts": [
 				"ext.collection/collection.js",
 				"ext.collection/bookcreator.js",
-				"ext.collection/check_load_from_localstorage.js"
+				"ext.collection/check_load_from_localstorage.js",
+				"ext.collection/suggest.js"
 			],
 			"dependencies": [
 				"ext.collection.bookcreator.styles",
@@ -66,10 +67,6 @@
 		},
 		"ext.collection.bookcreator.styles": {
 			"styles": "ext.collection.bookcreator.styles/bookcreator.less"
-		},
-		"ext.collection.suggest": {
-			"scripts": "ext.collection.suggest/suggest.js",
-			"dependencies": "ext.collection"
 		}
 	},
 	"ResourceFileModulePaths": {
