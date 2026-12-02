@@ -422,7 +422,7 @@ class SpecialCollection extends SpecialPage {
 		$out->addHTML( MessageBoxHelper::renderWarningBoxes() );
 		$out->addWikiMsg( 'coll-book_creator_intro' );
 
-		$out->addModules( 'ext.collection.checkLoadFromLocalStorage' );
+		$out->addModules( 'ext.collection' );
 
 		$title = Title::newFromText( $referer );
 		if ( $title === null || $title->equals( $this->getPageTitle( $par ) ) ) {

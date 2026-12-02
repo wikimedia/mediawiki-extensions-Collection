@@ -51,28 +51,21 @@
 		"ext.collection": {
 			"scripts": [
 				"ext.collection/collection.js",
-				"ext.collection/bookcreator.js"
+				"ext.collection/bookcreator.js",
+				"ext.collection/check_load_from_localstorage.js"
 			],
 			"dependencies": [
 				"ext.collection.bookcreator.styles",
 				"mediawiki.language",
 				"mediawiki.storage",
 				"mediawiki.util"
-			]
-		},
-		"ext.collection.bookcreator.styles": {
-			"styles": "ext.collection.bookcreator.styles/bookcreator.less"
-		},
-		"ext.collection.checkLoadFromLocalStorage": {
-			"scripts": "ext.collection.checkLoadFromLocalStorage/check_load_from_localstorage.js",
-			"dependencies": [
-				"ext.collection",
-				"ext.collection.bookcreator.styles",
-				"mediawiki.storage"
 			],
 			"messages": [
 				"coll-load_local_book"
 			]
+		},
+		"ext.collection.bookcreator.styles": {
+			"styles": "ext.collection.bookcreator.styles/bookcreator.less"
 		},
 		"ext.collection.suggest": {
 			"scripts": "ext.collection.suggest/suggest.js",

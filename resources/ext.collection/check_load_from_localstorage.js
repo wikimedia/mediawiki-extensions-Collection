@@ -4,6 +4,10 @@
  */
 ( function ( mw, $ ) {
 
+	if ( mw.util.getParamValue( 'bookcmd' ) !== 'book_creator' ) {
+		return;
+	}
+
 	var script_url = mw.util.wikiScript( 'api' );
 	$( () => {
 		var c = mw.storage.getObject( 'collection' ),
