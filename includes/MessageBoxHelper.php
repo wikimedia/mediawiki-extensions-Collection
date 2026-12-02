@@ -42,9 +42,6 @@ class MessageBoxHelper {
 	 * @param OutputPage $out
 	 */
 	public static function addModuleStyles( OutputPage $out ) {
-		$out->addModules( [
-			'ext.collection.bookcreator.messageBox'
-		] );
 		$out->addModuleStyles( [
 			'mediawiki.hlist',
 			'mediawiki.codex.messagebox.styles',

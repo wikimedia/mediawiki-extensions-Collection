@@ -71,12 +71,6 @@
 			"scripts": "ext.collection.suggest/suggest.js",
 			"dependencies": "ext.collection"
 		},
-		"ext.collection.bookcreator.messageBox": {
-			"dependencies": [
-				"mediawiki.hlist",
-				"ext.collection.bookcreator.messageBox.icons"
-			]
-		},
 		"ext.collection.bookcreator.messageBox.icons": {
 			"class": "MediaWiki\\ResourceLoader\\ImageModule",
 			"selector": ".collection-icon-{name}:before",
