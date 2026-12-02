@@ -29,8 +29,7 @@ use MediaWiki\Output\OutputPage;
  * A helper class to easily handle extra styles and render html for messages boxes informing
  * about on-ging Book Creator maintenance and unavailability of PDF generation feature.
  *
- * When Book Creator gets back to stable you can safely remove this class with all usages and all
- * ext.collection.bookcreator.messageBox modules.
+ * When Book Creator gets back to stable you can safely remove this class with all usages.
  *
  * @see https://phabricator.wikimedia.org/T175996
  */
@@ -45,7 +44,6 @@ class MessageBoxHelper {
 		$out->addModuleStyles( [
 			'mediawiki.hlist',
 			'mediawiki.codex.messagebox.styles',
-			'ext.collection.bookcreator.messageBox.icons',
 		] );
 	}
 
@@ -56,9 +54,7 @@ class MessageBoxHelper {
 	 */
 	public static function renderWarningBoxes() {
 		return Html::noticeBox(
-			Html::element( 'h5', [
-				'class' => 'collection-box-heading collection-icon-info',
-			], wfMessage( 'coll-notice-download-pdf-title' )->text() )
+			Html::element( 'h5', [], wfMessage( 'coll-notice-download-pdf-title' )->text() )
 			. Html::rawElement( 'p', [ 'class' => 'notice-text' ],
 				wfMessage( 'coll-notice-download-pdf-text' )->parse() ),
 			'collection-maintenance-box collection-notice-box'

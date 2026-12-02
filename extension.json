@@ -70,14 +70,6 @@
 		"ext.collection.suggest": {
 			"scripts": "ext.collection.suggest/suggest.js",
 			"dependencies": "ext.collection"
-		},
-		"ext.collection.bookcreator.messageBox.icons": {
-			"class": "MediaWiki\\ResourceLoader\\ImageModule",
-			"selector": ".collection-icon-{name}:before",
-			"images": {
-				"warning": "ext.collection.bookcreator.messageBox/images/warning-icon.svg",
-				"info": "ext.collection.bookcreator.messageBox/images/info-icon.svg"
-			}
 		}
 	},
 	"ResourceFileModulePaths": {
