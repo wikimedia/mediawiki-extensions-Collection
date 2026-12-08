@@ -6,7 +6,8 @@
 			"Shushruth",
 			"VASANTH S.N.",
 			"రహ్మానుద్దీన్",
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"coll-collection": "ಪುಸ್ತಕ",
@@ -39,6 +40,7 @@
 	"coll-no": "ಇಲ್ಲ",
 	"coll-cancel": "ರದ್ದು ಮಾಡು",
 	"coll-rendering_status": "<strong>ಸ್ಥಾನಮಾನ:</strong> $1",
+	"coll-rendering_page": "(ಪುಟ: $1)",
 	"coll-suggest_show": "ತೋರಿಸು",
 	"coll-print_export": "ಮುದ್ರಿಸು/ರಫ್ತು ಮಾಡು",
 	"coll-create_a_book": "ಪುಸ್ತಕವನ್ನು ಸೃಷ್ಟಿಸಿ",
@@ -63,6 +65,8 @@
 	"coll-show_collection_tooltip": "ನಿಮ್ಮ ಪುಸ್ತಕವನ್ನು ಸಂಪಾದಿಸಲು/ಡೌನ್ ಲೋಡ್ ಮಾಡಲು/ಕೊಳ್ಳಲು ಕ್ಲಿಕ್ಕಿಸಿ",
 	"coll-make_suggestions": "ಪುಟಗಳನ್ನು ಸೂಚಿಸು",
 	"coll-make_suggestions_tooltip": "ನಿಮ್ಮ ಪುಸ್ತಕದಲ್ಲಿನ ಪುಟಗಳ ಮೇಲೆ ಆಧಾರಿತ ಸೂಚನೆಗಳನ್ನು ತೋರಿಸು",
+	"coll-setting-toc-yes": "ಹೌದು",
+	"coll-setting-toc-no": "ಇಲ್ಲ",
 	"coll-attribution-anons": "ಅನಾಮಧೇಯ : $1",
 	"coll-article-attribution": "<b>$1</b> <i>ಮೂಲ:</i> $2 <i>ನೆರವಾದವರು:</i> $3",
 	"coll-image-attribution": "<b>$1</b> <i>ಮೂಲ:</i> $2 <i>ಪರವಾನಗಿ:</i> $3 <i>ನೆರವಾದವರು:</i> $4 <i>ಮೂಲ ಕಲಾವಿದ:</i> $5"
