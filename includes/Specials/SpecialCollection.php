@@ -555,7 +555,7 @@ class SpecialCollection extends SpecialPage {
 		$this->addHelpLink( 'Extension:Collection/Help' );
 		$out->setPageTitleMsg( $this->msg( 'coll-manage_your_book' ) );
 		$out->addModules( 'ext.collection' );
-		$out->addModuleStyles( [ 'mediawiki.hlist', 'ext.collection.bookcreator.styles' ] );
+		$out->addModuleStyles( [ 'mediawiki.hlist', 'ext.collection.styles' ] );
 		$out->addJsConfigVars( [
 			'wgCollectionDisableDownloadSection' => $config->get( 'CollectionDisableDownloadSection' )
 		] );

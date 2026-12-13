@@ -217,7 +217,7 @@ class Hooks implements
 
 		$out = $context->getOutput();
 		$out->addModules( 'ext.collection' );
-		$out->addModuleStyles( 'ext.collection.bookcreator.styles' );
+		$out->addModuleStyles( 'ext.collection.styles' );
 
 		$addRemoveState = $mode;
 		$helpPage = Title::newFromText( $context->msg( 'coll-helppage' )->text() );

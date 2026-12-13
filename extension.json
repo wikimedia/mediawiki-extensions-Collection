@@ -49,14 +49,15 @@
 	},
 	"ResourceModules": {
 		"ext.collection": {
+			"localBasePath": "resources/ext.collection",
 			"scripts": [
-				"ext.collection/collection.js",
-				"ext.collection/bookcreator.js",
-				"ext.collection/check_load_from_localstorage.js",
-				"ext.collection/suggest.js"
+				"collection.js",
+				"bookcreator.js",
+				"check_load_from_localstorage.js",
+				"suggest.js"
 			],
 			"dependencies": [
-				"ext.collection.bookcreator.styles",
+				"ext.collection.styles",
 				"mediawiki.language",
 				"mediawiki.storage",
 				"mediawiki.util"
@@ -65,13 +66,10 @@
 				"coll-load_local_book"
 			]
 		},
-		"ext.collection.bookcreator.styles": {
-			"styles": "ext.collection.bookcreator.styles/bookcreator.less"
+		"ext.collection.styles": {
+			"localBasePath": "resources/ext.collection.styles",
+			"styles": "bookcreator.less"
 		}
-	},
-	"ResourceFileModulePaths": {
-		"localBasePath": "resources",
-		"remoteExtPath": "Collection/resources"
 	},
 	"Hooks": {
 		"SidebarBeforeOutput": "main",
