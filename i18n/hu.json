@@ -11,7 +11,8 @@
 			"Glanthor Reviol",
 			"Macofe",
 			"Tacsipacsi",
-			"Boro"
+			"Boro",
+			"Koko1998"
 		]
 	},
 	"coll-desc": "[[Special:Book|Könyvek készítése]]",
@@ -141,7 +142,7 @@
 	"coll-add_category_tooltip": "Ezen kategória összes wikilapjának hozzáadása a könyvedhez",
 	"coll-add_this_page": "Ezen lap hozzáadása a könyvedhez",
 	"coll-add_page_tooltip": "A jelenlegi wikilap hozzáadása a könyvhöz",
-	"coll-bookscategory": "Wikipédia-könyvek",
+	"coll-bookscategory": "Könyvek",
 	"coll-clear_collection": "Könyv kiürítése",
 	"coll-clear_collection_confirm": "Valóban teljesen ki szeretnéd üríteni a könyved?",
 	"coll-clear_collection_tooltip": "Az összes lap eltávolítása az aktuális könyvedből",
