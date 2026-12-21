@@ -107,6 +107,7 @@
 	"coll-suggest_undo_tooltip": "ایہ عمل واپس کرو",
 	"coll-suggest_undo": "واپس",
 	"coll-load_local_book": "اپݨی کتاب $1 نال جاری رکھݨ کیتے \"OK\" کلک کرو جیندے وچ $2 وکی {{PLURAL:$2|ورقہ|ورقے}} ہن۔ اینکوں مٹاوݨ تے خالی کتاب نال شروع کرݨ کیتے \"Cancel\" کلک کرو۔",
+	"coll-format-rl": "ای کتاب (PDF، mwlib رینڈرر)",
 	"coll-format-epub": "ای کتاب (EPUB)",
 	"coll-format-odf": "ورڈ پروسیسر (اوپن ڈاکومنٹ)",
 	"coll-format-zim": "کیوکس (OpenZIM)",
