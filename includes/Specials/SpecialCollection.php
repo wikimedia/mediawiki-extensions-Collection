@@ -25,7 +25,7 @@ namespace MediaWiki\Extension\Collection\Specials;
 use MediaWiki\Api\ApiMain;
 use MediaWiki\Config\Config;
 use MediaWiki\Content\TextContent;
-use MediaWiki\Deferred\LinksUpdate\CategoryLinksTable;
+use MediaWiki\DB\VirtualDomains;
 use MediaWiki\Extension\Collection\MessageBoxHelper;
 use MediaWiki\Extension\Collection\Rendering\CollectionAPIResult;
 use MediaWiki\Extension\Collection\Rendering\CollectionRenderingAPI;
@@ -783,7 +783,7 @@ class SpecialCollection extends SpecialPage {
 
 		$dbr = MediaWikiServices::getInstance()
 			->getConnectionProvider()
-			->getReplicaDatabase( CategoryLinksTable::VIRTUAL_DOMAIN );
+			->getReplicaDatabase( VirtualDomains::LINKS );
 
 		$qb = $dbr->newSelectQueryBuilder()
 			->select( [ 'page_namespace', 'page_title' ] )
